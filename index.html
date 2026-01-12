@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal HR | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-color: #22d3ee;
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+            letter-spacing: -1px;
+        }
+
+        .contact-info {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .contact-info a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: rgba(34, 211, 238, 0.1);
+            color: var(--accent-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 4px;
+            border: 1px solid rgba(34, 211, 238, 0.3);
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .date {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        [cite_start]<h1>PRAJWAL HR [cite: 1]</h1>
+        <div class="contact-info">
+            [cite_start]<a href="tel:+918073181423"><i class="fas fa-phone"></i> +91-8073181423</a> [cite: 2] | 
+            [cite_start]<a href="mailto:prajjugowda856@gmail.com"><i class="fas fa-envelope"></i> prajjugowda856@gmail.com</a> [cite: 2]
+            <br><br>
+            [cite_start]<a href="https://github.com/prajwalhr2022/"><i class="fab fa-github"></i> GitHub</a> [cite: 2] | 
+            [cite_start]<a href="https://linkedin.com/in/prajwal-h-r/"><i class="fab fa-linkedin"></i> LinkedIn</a> [cite: 2]
+        </div>
+    </header>
+
+    <section id="profile">
+        <h2><i class="fas fa-user-circle"></i> Profile</h2>
+        <p style="color: var(--text-secondary);">
+            [cite_start]Passionate Information Science and Engineering graduate aiming for Software Development and DevOps roles[cite: 3]. 
+            [cite_start]Bringing practical experience in automation, AWS, and Agile methodologies[cite: 3]. 
+            [cite_start]Proficient in Python, Java and eager to contribute to impactful technical projects[cite: 4].
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2><i class="fas fa-code"></i> Technical Skills</h2>
+        <div class="card">
+            <div>
+                <strong>Languages & Core:</strong> 
+                <span class="skill-tag">SQL</span> <span class="skill-tag">Java</span> <span class="skill-tag">Python</span> 
+                [cite_start]<span class="skill-tag">Data Structures</span> <span class="skill-tag">OOPS</span> <span class="skill-tag">Bash Scripting</span> [cite: 16]
+            </div>
+            <div style="margin-top: 15px;">
+                <strong>Tools & DevOps:</strong> 
+                <span class="skill-tag">AWS</span> <span class="skill-tag">Jenkins</span> <span class="skill-tag">Ansible</span> 
+                [cite_start]<span class="skill-tag">Docker</span> <span class="skill-tag">Terraform</span> <span class="skill-tag">Git</span> [cite: 17]
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+        <div class="grid">
+            <div class="card">
+                [cite_start]<span class="date">Oct 2024 - Nov 2024 [cite: 35]</span>
+                <h3>AI Sign Language Detector</h3>
+                [cite_start]<p style="font-size: 0.9rem; color: var(--text-secondary);">Real-time recognition system using OpenCV and MediaPipe with 90% accuracy[cite: 36, 38].</p>
+                [cite_start]<a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a> [cite: 32]
+            </div>
+            <div class="card">
+                [cite_start]<span class="date">Feb 2025 - Mar 2025 [cite: 41]</span>
+                <h3>Serverless Quiz App</h3>
+                [cite_start]<p style="font-size: 0.9rem; color: var(--text-secondary);">React application deployed on AWS using Cognito and Amplify for CI/CD automation[cite: 40, 43].</p>
+                [cite_start]<a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a> [cite: 39]
+            </div>
+            <div class="card">
+                [cite_start]<span class="date">Feb 2025 - Mar 2025 [cite: 45]</span>
+                <h3>AWS Calculator App</h3>
+                [cite_start]<p style="font-size: 0.9rem; color: var(--text-secondary);">Serverless web app utilizing Lambda functions and DynamoDB for resilient calculations[cite: 46, 48].</p>
+                [cite_start]<a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a> [cite: 44]
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2><i class="fas fa-briefcase"></i> Experience</h2>
+        <div class="card">
+            [cite_start]<span class="date">Nov 2023 - Dec 2023 [cite: 34]</span>
+            <h3>Internship | [cite_start]Amazon Academy [cite: 27, 28]</h3>
+            <ul>
+                [cite_start]<li>Deployed a website on AWS and mastered foundational cloud services[cite: 29].</li>
+                [cite_start]<li>Gained hands-on experience with EC2, S3, RDS, IAM, and VPC[cite: 30].</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <div class="card">
+            [cite_start]<h3>Visvesvaraya Technological University [cite: 6]</h3>
+            [cite_start]<p>B.E. in Information Science and Engineering [cite: 7]</p>
+            [cite_start]<p><strong>GPA: 7.4/10</strong> [cite: 8] | [cite_start]<span class="date" style="display:inline;">2021-2025 [cite: 12]</span></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Prajwal HR. Built with focus on Cloud & DevOps.</p>
+    </footer>
+</div>
+
+</body>
+</html>
